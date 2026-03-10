@@ -1,0 +1,10 @@
+{
+  "name": "telegram-bot",
+  "version": "1.0.0",
+  "description": "DexterLogovo Support Telegram Bot",
+  "scripts": {
+    "dev": "bun --hot index.ts",
+    "start": "python3 bot.py",
+    "install-deps": "pip3 install -r requirements.txt"
+  }
+}
